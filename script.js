@@ -279,6 +279,17 @@
       }).join('') + '</ul></div></section>';
   }
 
+  function renderVisits() {
+    var v = list(S.companyVisits), s = S.companyVisitsSection || {};
+    if (!v.length) return '';
+    return '<section class="section events-sec" id="visits"><div class="container">' +
+      sectionHead(s.title, s.intro) +
+      '<ul class="event-list">' + v.map(function (e) {
+        return '<li class="event-row"><p class="event-date">' + esc(e.date) + '</p><div><h3 class="event-title">' + esc(e.name) + '</h3>' +
+          (e.kind ? '<p class="event-place">' + esc(e.kind) + '</p>' : '') + (e.note ? '<p>' + esc(e.note) + '</p>' : '') + '</div></li>';
+      }).join('') + '</ul></div></section>';
+  }
+
   function renderSponsors() {
     var sp = list(S.sponsors), s = S.sponsorsSection || {};
     var show = S.settings && S.settings.showEmptyPhotoSlots;
@@ -357,7 +368,7 @@
         page('team', renderTeam() + renderGallery()) +
         page('robot', renderRobot()) +
         page('legacy', renderLegacy()) +
-        page('stem', renderStem() + renderEvents()) +
+        page('stem', renderStem() + renderVisits() + renderEvents()) +
         page('play', renderGame()) +
         page('contact', renderContact()) +
       '</main>' + renderFooter();

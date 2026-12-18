@@ -224,6 +224,19 @@ window.SITE = {
       text: "Steiner Ranch Elementary is in Austin, Texas, in Leander ISD, and is one of the five elementary schools that feed into our high school. We were excited to join their annual STEAM Night and make a lasting impact on our community. We shared our experience in FIRST and our knowledge of STEAM. It meant even more because it was the first time in almost two years that students could do a hands-on activity like this, after the pandemic." },
   ],
 
+  /* ---------- Company visits (optional) ----------
+     Leave the list empty ( [] ) and this section disappears. */
+  companyVisitsSection: {
+    title: "Company visits",
+    intro: "Engineers and companies we are meeting with in January.",
+  },
+  companyVisits: [
+    { date: "Jan 6", name: "Ad Astra Rocket Company", kind: "Video call with their engineers" },
+    { date: "Jan 8", name: "Talentum", kind: "Video call" },
+    { date: "Jan 20", name: "Mixer Design", kind: "Studio tour", note: "About 10 students from the team." },
+    { date: "Jan 29", name: "Firefly Aerospace", kind: "Facility tour" },
+  ],
+
   /* ---------- Upcoming events (optional) ----------
      Leave the list empty ( [] ) and this section disappears.
      Example:  { date: "Dec 14, 2026", name: "League Meet 1", place: "Austin, TX", note: "Come cheer us on." }  */
